@@ -58,33 +58,19 @@ hr_is/
 - MySQL Server (XAMPP / WAMP)
 
 ### 2️⃣ Install Dependencies
-```bash
+bash
 pip install pillow matplotlib mysql-connector-python
-```
+
 
 ### 3️⃣ Database Configuration
 Update your database credentials in `database.py` or `config.py`:
-```python
+ python
 HOST = "localhost"
 USER = "root"
 PASSWORD = ""
 DATABASE = "hr_is"
-```
 
----
 
 ## ▶️ Running the Application
 ```bash
 python main.py
-```
-
----
-
-## 👨‍💻 Author
-**Kc Holgado**  
-Bachelor of Science in Information Technology
-
----
-
-## 📄 License
-For educational purposes only.
